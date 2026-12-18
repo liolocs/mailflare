@@ -18,6 +18,9 @@ interface CloudflareEnv {
 	AI_MODEL?: string;
 	AI_BASE_URL?: string;
 	AI_API_KEY?: string;
+	/** HTTPS endpoint that returns the sender's customer records for auto-drafts; with CUSTOMER_CONTEXT_TOKEN. Off when unset. See src/lib/agent/customer-context.ts. */
+	CUSTOMER_CONTEXT_URL?: string;
+	CUSTOMER_CONTEXT_TOKEN?: string;
 	/** Encrypts saved MCP tokens (at least 16 characters). Without it they are stored in plain text after a warning. */
 	MCP_ENCRYPTION_KEY?: string;
 	/** The installation's encryption key (at least 16 characters): saved passwords of outside mail accounts; MCP falls back to it. */
